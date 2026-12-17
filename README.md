@@ -42,3 +42,4 @@ Open index.html in your browser or use the VS Code Live Server extension.
 Explore the MovieHub application and enjoy searching for your favorite movies!
 
 🌐 Live Demo
+# https://moviehub-project-coral.vercel.app/
